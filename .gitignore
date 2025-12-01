@@ -1,0 +1,10 @@
+# ignore all initially, then unignore directories, and files with an extension
+# this is so that extensionless binary files are ignored.
+*
+!*.*
+!*/
+
+*.o
+*.hi
+
+dist-newstyle
