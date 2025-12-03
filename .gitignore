@@ -7,4 +7,6 @@
 *.o
 *.hi
 
+.vscode
+
 dist-newstyle
